@@ -16,7 +16,7 @@ public record ModMetadata : IModMetadata
     public string Name { get; init; } = "SOCOM Armory";
     public string Author { get; init; } = "MT_Militia";
     public List<string> Contributors { get; init; } = ["Srispt", "EpicRangeTime"];
-    public Version Version { get; init; } = new(typeof(ModMetadata).Assembly.GetName().Version?.ToString(3) ?? "2.0.3");
+    public Version Version { get; init; } = new(typeof(ModMetadata).Assembly.GetName().Version?.ToString(3) ?? "2.0.4");
     public Range SptVersion { get; init; } = new("~4.1.6");
     public Dictionary<string, Range> ModDependencies { get; init; } = new()
     {

@@ -51,7 +51,7 @@
       "insurance_price_coef": 19,
       "minLevel": 17,
       "minSalesSum": 25000,
-      "minStanding": 0.29,
+      "minStanding": 0.09,
       "repair_price_coef": 180
     },
     {
@@ -61,7 +61,7 @@
       "insurance_price_coef": 17,
       "minLevel": 27,
       "minSalesSum": 50000,
-      "minStanding": 0.35,
+      "minStanding": 0.15,
       "repair_price_coef": 175
     },
     {
@@ -71,7 +71,7 @@
       "insurance_price_coef": 15,
       "minLevel": 37,
       "minSalesSum": 100000,
-      "minStanding": 0.44,
+      "minStanding": 0.24,
       "repair_price_coef": 165
     }
   ],
@@ -130,5 +130,5 @@
     "5b5f764186f77447ec5d7714"
   ],
   "sell_modifier_for_prohibited_items": 0,
-  "unlockedByDefault": false
+  "unlockedByDefault": true
 }

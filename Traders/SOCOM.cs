@@ -66,5 +66,8 @@ public class SOCOM(
         // Test 15B: use WTT CommonLib 3.0.6 public quest API after trader registration.
         // WTT CommonLib loads quest definitions, locales and quest assort from db/CustomQuests.
         await wttCommon.CustomQuestService.CreateCustomQuests(Assembly.GetExecutingAssembly(), "db/CustomQuests");
+
+        // Custom placement zones are registered separately from quest definitions.
+        await wttCommon.CustomQuestZoneService.CreateCustomQuestZones(Assembly.GetExecutingAssembly(), "db/CustomQuestZones");
     }
 }

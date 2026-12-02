@@ -9,7 +9,14 @@ All original creative credit belongs to MT_Militia. The original author explicit
 - Updated compatibility with SPT 4.1.6 server APIs.
 - Changed `"unlockedByDefault": false` to `true` to avoid potential starting quest lockouts with different profiles.
 
-No other gameplay changes are intended.
+### 2.0.4 — Progression and quest zone fixes
+
+- Corrected SOCOM LL2/LL3/LL4 reputation requirements to 0.09/0.15/0.24 so profiles starting at zero standing can reach all loyalty levels with the existing eight quests.
+- Register custom quest placement zones through WTT CommonLib, including the Deniable Signal jammer zone on Customs.
+- Preserve original zone coordinates, rotation, dimensions, quest IDs, quest rewards, item IDs, level and spending requirements, and trader availability.
+- Existing profiles should not require a wipe. Back up profiles before updating.
+
+The 2.0.4 source changes are prepared; the player archive requires a new build against SPT 4.1.6 and compatible WTT CommonLib references. In-game placement has not been verified.
 
 ## Installation
 
